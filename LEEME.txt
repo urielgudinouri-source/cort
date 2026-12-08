@@ -1,0 +1,7 @@
+FUERA DE CUADRO — VERSIÓN 5 (pantallas completas)
+Abre index.html en Chrome, Edge o Firefox. No necesita instalación ni servidor.
+Edita data.js para cambiar grupos, especialidades, cortometrajes, integrantes y videoUrl.
+En platform puedes cambiar madeBy ("5.º de Computación") y school ("IPIC"): aparecen en el inicio, el cierre, los créditos y el pie de página.
+Regla: grupos de 1.º y 3.º semestre = 4 cortometrajes; 5.º semestre = 1 cortometraje.
+Los textos de ejemplo no son reales: sustitúyelos antes de presentar la plataforma.
+Novedades V5: grano de película, visor de cámara con REC y código de tiempo, cinta con los títulos, barra de progreso, paralaje con el cursor y vista previa muda del video dentro de cada forma (solo si videoUrl es .mp4/.webm; YouTube/Vimeo no la muestran).
